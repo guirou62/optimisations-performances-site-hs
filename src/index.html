@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ Shadowbyte — Profil</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script type="module" src="js/index.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <div class="app-layout">
+
+    <!-- ══ SIDEBAR ══════════════════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-name">Shadowbyte</div>
+        <div class="logo-sub">Official Page</div>
+      </div>
+      <div class="sidebar-avatar">
+        <div class="avatar-circle">S</div>
+        <div class="avatar-name">DJ Shadowbyte</div>
+        <div class="avatar-genre">Techno · Industrial</div>
+      </div>
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+      <div class="sidebar-footer">Null Records © 2025</div>
+    </aside>
+
+    <!-- ══ ZONE PRINCIPALE ══════════════════ -->
+    <div class="main-area">
+
+      <!-- Bannière -->
+      <div class="page-header">
+        <div class="page-header-bg">
+          <img src="images/hero.jpg" alt="Bannière DJ Shadowbyte">
+        </div>
+        <div class="floating-note">♪</div>
+        <div class="floating-note">♫</div>
+        <div class="floating-note">♩</div>
+        <div class="page-header-content">
+          <h1 class="profile-name">DJ Shadowbyte</h1>
+          <p class="profile-genre">Techno / Industrial / Ambient</p>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div style="display:flex;gap:32px;padding:16px 32px;background:#111118;border-bottom:1px solid #1e1e2e">
+        <div class="stat-item" style="text-align:center">
+          <span class="stat-num" style="font-family:'Oswald',sans-serif;font-size:20px;color:#fff;display:block">—</span>
+          <span style="font-size:11px;color:#555;text-transform:uppercase;letter-spacing:1px">Followers</span>
+        </div>
+        <div class="stat-item" style="text-align:center">
+          <span class="stat-num" style="font-family:'Oswald',sans-serif;font-size:20px;color:#fff;display:block">—</span>
+          <span style="font-size:11px;color:#555;text-transform:uppercase;letter-spacing:1px">Following</span>
+        </div>
+        <div class="stat-item" style="text-align:center">
+          <span class="stat-num" style="font-family:'Oswald',sans-serif;font-size:20px;color:#fff;display:block">—</span>
+          <span style="font-size:11px;color:#555;text-transform:uppercase;letter-spacing:1px">Tracks</span>
+        </div>
+      </div>
+
+      <!-- Contenu -->
+      <div class="page-content">
+
+        <div class="section-block">
+          <div class="section-title">Infos</div>
+          <p class="profile-location" style="font-size:13px;color:#aaa;margin-bottom:8px"></p>
+          <p class="profile-bio-text" style="font-size:13px;color:#999;line-height:1.7"></p>
+        </div>
+
+        <div class="section-block">
+          <div class="section-title">Dernières tracks</div>
+          <div id="tracksList"></div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-title">Style Breakdown</div>
+          <div class="skill-bars">
+            <div class="skill-row">
+              <span class="skill-label">Techno</span>
+              <div class="bar-container"><div class="bar" data-target="85"></div></div>
+              <span class="skill-pct">0%</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-label">Ambient</span>
+              <div class="bar-container"><div class="bar" data-target="60"></div></div>
+              <span class="skill-pct">0%</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-label">Breakbeat</span>
+              <div class="bar-container"><div class="bar" data-target="75"></div></div>
+              <span class="skill-pct">0%</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-label">Industrial</span>
+              <div class="bar-container"><div class="bar" data-target="70"></div></div>
+              <span class="skill-pct">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-title">Friends (8)</div>
+          <div class="friends-grid" id="friendsGrid"></div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-title">Comments</div>
+          <div class="comments-list" id="commentsList"></div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-title">Photos récentes</div>
+          <div class="gallery-grid">
+            <div class="gallery-item"><img src="images/gallery1.jpg" alt="Live Berlin"><div class="gallery-caption">Live — Berghain, Berlin</div></div>
+            <div class="gallery-item"><img src="images/gallery2.jpg" alt="Studio"><div class="gallery-caption">Studio session</div></div>
+            <div class="gallery-item"><img src="images/gallery3.jpg" alt="Backstage"><div class="gallery-caption">Backstage — Rex Club</div></div>
+            <div class="gallery-item"><img src="images/gallery4.jpg" alt="Crowd"><div class="gallery-caption">Crowd — Aéronef</div></div>
+            <div class="gallery-item"><img src="images/gallery5.jpg" alt="Setup"><div class="gallery-caption">Setup — DGTL</div></div>
+            <div class="gallery-item"><img src="images/gallery6.jpg" alt="Collab"><div class="gallery-caption">Collab session</div></div>
+          </div>
+        </div>
+
+        <!-- Deuxième série d'images — encore plus de poids non lazy -->
+        <div class="section-block">
+          <div class="section-title">Événements passés</div>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <img src="images/event5.jpg" alt="Shadowbyte Sessions #23" style="width:100%;border-radius:8px">
+            <img src="images/event6.jpg" alt="Berghain Night" style="width:100%;border-radius:8px">
+            <img src="images/event1.jpg" alt="Shadowbyte Sessions #24" style="width:100%;border-radius:8px">
+            <img src="images/event2.jpg" alt="Klub Nuit Blanche" style="width:100%;border-radius:8px">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-suggestions" id="scrollSuggestions">
+    <div class="sugg-title">Suggestions</div>
+    <div id="suggList"></div>
+  </div>
+
+</body>
+</html>

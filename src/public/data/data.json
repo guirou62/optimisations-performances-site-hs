@@ -1,0 +1,61 @@
+{
+  "profile": {
+    "name": "DJ Shadowbyte",
+    "realName": "Julien Marchand",
+    "location": "Lille, France",
+    "genre": "Techno / Industrial / Ambient",
+    "bio": "Producteur et DJ lillois depuis 2015. Fondateur du label Null Records. Résident à l'Aéronef.",
+    "followers": 12480,
+    "following": 342,
+    "tracks": 47
+  },
+  "tracks": [
+    { "id": 1, "title": "Fracture Zero",     "album": "Fracture/Zero",  "year": 2022, "duration": "6:42", "plays": 84200 },
+    { "id": 2, "title": "Void Protocol",     "album": "Fracture/Zero",  "year": 2022, "duration": "8:15", "plays": 61000 },
+    { "id": 3, "title": "Signal Loss",       "album": "Fracture/Zero",  "year": 2022, "duration": "5:58", "plays": 47300 },
+    { "id": 4, "title": "Dark Matter Loop",  "album": "Null Entry EP",  "year": 2021, "duration": "7:20", "plays": 39800 },
+    { "id": 5, "title": "Null Entry",        "album": "Null Entry EP",  "year": 2021, "duration": "9:04", "plays": 28100 },
+    { "id": 6, "title": "Binary Collapse",   "album": "Null Entry EP",  "year": 2021, "duration": "6:11", "plays": 22400 },
+    { "id": 7, "title": "Reboot Sequence",   "album": "Singles",        "year": 2023, "duration": "7:55", "plays": 18700 },
+    { "id": 8, "title": "Phase Drift",       "album": "Singles",        "year": 2023, "duration": "6:30", "plays": 15200 },
+    { "id": 9, "title": "Corridor",          "album": "Singles",        "year": 2020, "duration": "5:44", "plays": 12900 },
+    { "id": 10,"title": "Iron Curtain",      "album": "Singles",        "year": 2020, "duration": "8:02", "plays": 10400 }
+  ],
+  "albums": [
+    { "id": 1, "title": "Fracture/Zero", "year": 2022, "tracks": 8,  "cover": "images/album1.jpg" },
+    { "id": 2, "title": "Null Entry EP", "year": 2021, "tracks": 4,  "cover": "images/album2.jpg" },
+    { "id": 3, "title": "Singles",       "year": 2020, "tracks": 12, "cover": "images/album3.jpg" }
+  ],
+  "friends": [
+    { "id": 1, "name": "Klara Voss",   "genre": "Minimal Techno" },
+    { "id": 2, "name": "Rex_Unit",     "genre": "Hardcore / Noise" },
+    { "id": 3, "name": "Mara Depth",   "genre": "Dark Ambient" },
+    { "id": 4, "name": "Circuit_19",   "genre": "EBM / Industrial" },
+    { "id": 5, "name": "Yael Syn",     "genre": "Electro / Detroit" },
+    { "id": 6, "name": "Drone_FR",     "genre": "Drone / Experimental" },
+    { "id": 7, "name": "Bastian K.",   "genre": "Dub Techno" },
+    { "id": 8, "name": "Null_Sister",  "genre": "Noise / Power Electronics" }
+  ],
+  "events": [
+    { "id": 1, "title": "Shadowbyte Sessions #24", "venue": "Aéronef",     "city": "Lille",     "country": "FR", "date": "15 AVR 2025", "time": "23:00 → 06:00", "cover": "images/event1.jpg", "past": false },
+    { "id": 2, "title": "Klub Nuit Blanche",       "venue": "Rex Club",    "city": "Paris",     "country": "FR", "date": "02 MAI 2025", "time": "00:00 → 07:00", "cover": "images/event2.jpg", "past": false },
+    { "id": 3, "title": "DGTL Festival",           "venue": "NDSM Wharf",  "city": "Amsterdam", "country": "NL", "date": "18 MAI 2025", "time": "20:00 → 04:00", "cover": "images/event3.jpg", "past": false },
+    { "id": 4, "title": "Fabric Takeover",         "venue": "Fabric",      "city": "London",    "country": "UK", "date": "07 JUN 2025", "time": "22:00 → 08:00", "cover": "images/event4.jpg", "past": false },
+    { "id": 5, "title": "Shadowbyte Sessions #23", "venue": "Aéronef",     "city": "Lille",     "country": "FR", "date": "18 JAN 2025", "time": "23:00 → 06:00", "cover": "images/event5.jpg", "past": true  },
+    { "id": 6, "title": "Berghain Night",          "venue": "Berghain",    "city": "Berlin",    "country": "DE", "date": "04 JAN 2025", "time": "00:00 → 10:00", "cover": "images/event6.jpg", "past": true  }
+  ],
+  "comments": [
+    { "id": 1, "author": "Klara Voss",  "text": "Set incroyable à Berlin la semaine dernière. Hâte de rejouer ensemble.", "time": "il y a 2h" },
+    { "id": 2, "author": "Rex_Unit",    "text": "Fracture Zero tourne en boucle depuis 3 jours. Monstre.", "time": "il y a 5h" },
+    { "id": 3, "author": "Mara Depth",  "text": "Tu passes quand à Paris ? On doit organiser quelque chose au Rex.", "time": "hier" },
+    { "id": 4, "author": "Circuit_19",  "text": "Le live à l'Aéronef en janvier c'était une autre dimension.", "time": "il y a 2 jours" }
+  ],
+  "gallery": [
+    { "id": 1, "src": "images/gallery1.jpg", "caption": "Live — Berghain, Berlin" },
+    { "id": 2, "src": "images/gallery2.jpg", "caption": "Studio session — Null Records" },
+    { "id": 3, "src": "images/gallery3.jpg", "caption": "Backstage — Rex Club" },
+    { "id": 4, "src": "images/gallery4.jpg", "caption": "Crowd — Aéronef" },
+    { "id": 5, "src": "images/gallery5.jpg", "caption": "Setup — DGTL Festival" },
+    { "id": 6, "src": "images/gallery6.jpg", "caption": "Collab — Klara Voss" }
+  ]
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ Shadowbyte — Événements</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script type="module" src="js/events.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+  <div class="app-layout">
+
+    <!-- ══ SIDEBAR ══════════════════════════ -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-name">Shadowbyte</div>
+        <div class="logo-sub">Official Page</div>
+      </div>
+      <div class="sidebar-avatar">
+        <div class="avatar-circle">S</div>
+        <div class="avatar-name">DJ Shadowbyte</div>
+        <div class="avatar-genre">Techno · Industrial</div>
+      </div>
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+      <div class="sidebar-footer">Null Records © 2025</div>
+    </aside>
+
+    <!-- ══ ZONE PRINCIPALE ══════════════════ -->
+    <div class="main-area">
+
+      <div class="page-header">
+        <div class="page-header-bg">
+          <img src="images/event1.jpg" alt="Événements">
+        </div>
+        <div class="page-header-content">
+          <h1>Événements</h1>
+          <p>Dates · Festivals · Clubs</p>
+        </div>
+      </div>
+
+      <div class="page-content">
+
+        <div class="section-block">
+          <div class="section-title">Agenda</div>
+          <div class="events-filter">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="upcoming">À venir</button>
+            <button class="filter-btn" data-filter="past">Passés</button>
+          </div>
+          <div class="events-list" id="eventsList"></div>
+        </div>
+
+        <div class="section-block">
+          <div class="section-title">Galerie</div>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-suggestions" id="scrollSuggestions">
+    <div class="sugg-title">Suggestions</div>
+    <div id="suggList"></div>
+  </div>
+
+</body>
+</html>
