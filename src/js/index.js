@@ -56,7 +56,6 @@ for (var j = 0; j < recent.length; j++) {
 }
 tracksList.innerHTML = tHtml;
 
-// Anti-pattern : sélecteur DOM dans une boucle + forced reflow
 for (var k = 0; k < recent.length; k++) {
   var items = document.querySelectorAll('.track-item');
   var h = items[k].offsetHeight;
@@ -79,16 +78,16 @@ animateBars();
 // ─── COMMENTS ─────────────────────────────────
 
 var commentsList = document.getElementById('commentsList');
-var cHtml = '';
 for (var m = 0; m < data.comments.length; m++) {
   var c = data.comments[m];
-  cHtml += '<div class="comment-card">' +
+  var card = document.createElement('div');
+  card.className = 'comment-card';
+  card.innerHTML =
     '<div class="comment-av" style="background:' + getColor(m) + '">' + initial(c.author) + '</div>' +
     '<div class="comment-body">' +
       '<div class="comment-author">' + c.author + '</div>' +
       '<div class="comment-text">' + c.text + '</div>' +
       '<div class="comment-time">' + c.time + '</div>' +
-    '</div>' +
-  '</div>';
+    '</div>';
+  commentsList.appendChild(card);
 }
-commentsList.innerHTML = cHtml;

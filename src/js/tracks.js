@@ -13,7 +13,6 @@ var aHtml = '';
 for (var i = 0; i < data.albums.length; i++) {
   var a = data.albums[i];
   aHtml += '<div class="album-card" onclick="filterByAlbum(\'' + a.title + '\')">' +
-    // Anti-pattern : image sans width/height ni loading=lazy
     '<img src="' + a.cover + '" alt="' + a.title + '">' +
     '<div class="album-info">' +
       '<div class="album-title">' + a.title + '</div>' +
@@ -38,7 +37,6 @@ function renderTracks(filter) {
   for (var i = 0; i < tracks.length; i++) {
     var t = tracks[i];
     html += '<div class="track-item" id="track-' + t.id + '">' +
-      // Anti-pattern : image sans width/height ni loading=lazy
       '<img class="track-cover-img" src="images/track' + t.id + '.jpg" alt="' + t.title + '" onerror="this.style.display=\'none\';this.nextSibling.style.display=\'flex\'">' +
       '<div class="track-cover-placeholder" style="background:' + getColor(i) + ';display:none">' + emojis[i % emojis.length] + '</div>' +
       '<div class="track-info">' +
@@ -51,7 +49,6 @@ function renderTracks(filter) {
   }
   list.innerHTML = html;
 
-  // Anti-pattern : sélecteur DOM dans une boucle + forced reflow
   for (var k = 0; k < tracks.length; k++) {
     var items = document.querySelectorAll('.track-item');
     var h = items[k].offsetHeight;

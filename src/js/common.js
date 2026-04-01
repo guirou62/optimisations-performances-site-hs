@@ -15,7 +15,7 @@ export function getBg(i)    { return BG_DARK[i % BG_DARK.length]; }
 export function initial(name) { return name.charAt(0).toUpperCase(); }
 export function fmtNum(n) { return Number(n).toLocaleString('fr-FR'); }
 
-// ─── CHARGEMENT DES DONNÉES (XHR synchrone — anti-pattern) ──
+// ─── CHARGEMENT DES DONNÉES ──────────────────
 
 export function loadData() {
   var xhr = new XMLHttpRequest();
@@ -23,7 +23,6 @@ export function loadData() {
   xhr.send();
   var data = JSON.parse(xhr.responseText);
 
-  // Traitement lourd simulé au chargement — bloque le thread principal
   var result = 0;
   for (var i = 0; i < 8000000; i++) {
     result += Math.sqrt(i) * Math.sin(i);
@@ -67,7 +66,7 @@ export function initScrollProgress() {
   });
 }
 
-// ─── FLOATING NOTES (anti-pattern : left/top au lieu de transform) ──
+// ─── FLOATING NOTES ───────────────────────────
 
 export function initFloatingNotes() {
   var notes = document.querySelectorAll('.floating-note');
@@ -91,16 +90,15 @@ export function initFloatingNotes() {
       positions[j].y += positions[j].dy;
       if (positions[j].x > window.innerWidth - 30 || positions[j].x < 10) positions[j].dx *= -1;
       if (positions[j].y > 220 || positions[j].y < 10) positions[j].dy *= -1;
-      // Anti-pattern : modification de left/top → force layout à chaque frame
       notes[j].style.left = positions[j].x + 'px';
       notes[j].style.top  = positions[j].y + 'px';
     }
-    setTimeout(step, 16); // Anti-pattern : setTimeout au lieu de requestAnimationFrame
+    setTimeout(step, 16);
   }
   step();
 }
 
-// ─── SCROLL SUGGESTIONS (anti-pattern : calcul lourd sans throttle) ──
+// ─── SCROLL SUGGESTIONS ───────────────────────
 
 var suggestionSets = [
   ['Klara Voss', 'Rex_Unit', 'Mara Depth'],
@@ -115,7 +113,6 @@ export function initScrollSuggestions() {
   if (!box || !list) return;
 
   window.addEventListener('scroll', function() {
-    // Anti-pattern : calcul lourd exécuté à chaque événement scroll
     var t = Date.now(); var r = 0;
     for (var i = 0; i < 400000; i++) r += Math.sqrt(i);
 
@@ -130,7 +127,7 @@ export function initScrollSuggestions() {
   });
 }
 
-// ─── SKILL BARS (anti-pattern : setTimeout au lieu de requestAnimationFrame) ──
+// ─── SKILL BARS ───────────────────────────────
 
 export function animateBars() {
   var bars = document.querySelectorAll('.bar');
@@ -144,7 +141,7 @@ export function animateBars() {
           bar.style.width = current + '%';
           if (pctEl) pctEl.textContent = current + '%';
           current++;
-          setTimeout(step, 14); // Anti-pattern
+          setTimeout(step, 14);
         }
       }
       step();

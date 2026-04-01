@@ -36,7 +36,6 @@ function renderEvents() {
     var e = events[i];
     var pastClass = e.past ? ' past' : '';
     html += '<div class="event-card' + pastClass + '">' +
-      // Anti-pattern : image sans width/height ni loading=lazy
       '<img src="' + e.cover + '" alt="' + e.title + '" onerror="this.style.display=\'none\';this.nextSibling.style.display=\'flex\'">' +
       '<div class="event-placeholder" style="background:' + getColor(i + 2) + ';display:none">' + emojis[i % emojis.length] + '</div>' +
       '<div class="event-date-badge">' + e.date + '</div>' +
@@ -62,7 +61,6 @@ var gHtml = '';
 for (var i = 0; i < data.gallery.length; i++) {
   var g = data.gallery[i];
   gHtml += '<div class="gallery-item">' +
-    // Anti-pattern : image sans loading=lazy ni width/height
     '<img src="' + g.src + '" alt="' + g.caption + '" onerror="this.style.display=\'none\';this.nextSibling.style.display=\'flex\'">' +
     '<div class="gallery-placeholder" style="background:' + bgColors[i % bgColors.length] + ';display:none">' + galleryEmojis[i % galleryEmojis.length] + '</div>' +
     '<div class="gallery-caption">' + g.caption + '</div>' +
